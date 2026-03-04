@@ -31,7 +31,6 @@ export class CategorisPage extends BasePage {
    * Click on the categories list menu
    */
   async clickCategoriesList(): Promise<void> {
-    // await this.page.waitForTimeout(40000); // Wait for 2 seconds to ensure the page is fully loaded
     await this.categoriesList.click();
   }
 
