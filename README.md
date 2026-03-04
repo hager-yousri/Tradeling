@@ -10,11 +10,7 @@ Playwright test automation framework built with TypeScript for E2E testing.
 - [Installation](#installation)
 - [Running Tests](#running-tests)
 - [Test Scripts](#test-scripts)
-- [Writing Tests](#writing-tests)
-- [Page Object Model](#page-object-model)
 - [Test Reports](#test-reports)
-- [Configuration](#configuration)
-- [Best Practices](#best-practices)
 
 ## ✨ Features
 
