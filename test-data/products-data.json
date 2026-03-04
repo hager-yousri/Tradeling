@@ -1,0 +1,30 @@
+{
+  "searchTerms": {
+    "dress": {
+      "term": "dress",
+      "description": "Search for dresses",
+      "expectedResultsContain": "dress"
+    },
+    "top": {
+      "term": "top",
+      "description": "Search for tops",
+      "expectedResultsContain": "top"
+    },
+    "jeans": {
+      "term": "jeans",
+      "description": "Search for jeans",
+      "expectedResultsContain": "jean"
+    },
+    "shirt": {
+      "term": "shirt",
+      "description": "Search for shirts",
+      "expectedResultsContain": "shirt"
+    }
+  },
+  "invalidSearchTerms": {
+    "random": {
+      "term": "xyzabc123",
+      "description": "Search term that should return no results"
+    }
+  }
+}

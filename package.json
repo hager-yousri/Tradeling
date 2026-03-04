@@ -1,0 +1,46 @@
+{
+  "name": "playwright-professional-framework",
+  "version": "1.0.0",
+  "description": "Enterprise-grade Playwright test automation framework with TypeScript",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:ui": "playwright test tests/ui",
+    "test:api": "playwright test tests/api",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:dev": "playwright test --project=dev-*",
+    "test:prod": "playwright test --project=prod-*",
+    "test:dev-chromium": "playwright test --project=dev-chromium",
+    "test:prod-chromium": "playwright test --project=prod-chromium",
+    "test:dev-api": "playwright test --project=dev-api",
+    "test:prod-api": "playwright test --project=prod-api",
+    "report": "playwright show-report",
+    "lint": "eslint . --ext .ts",
+    "lint:fix": "eslint . --ext .ts --fix",
+    "format": "prettier --write \"**/*.{ts,json,md}\"",
+    "format:check": "prettier --check \"**/*.{ts,json,md}\"",
+    "pretest": "npm run lint",
+    "install:browsers": "playwright install"
+  },
+  "keywords": [
+    "playwright",
+    "typescript",
+    "test-automation",
+    "e2e",
+    "api-testing"
+  ],
+  "author": "",
+  "license": "MIT",
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "@types/node": "^20.10.0",
+    "@typescript-eslint/eslint-plugin": "^6.15.0",
+    "@typescript-eslint/parser": "^6.15.0",
+    "eslint": "^8.56.0",
+    "eslint-config-prettier": "^9.1.0",
+    "eslint-plugin-playwright": "^0.20.0",
+    "prettier": "^3.1.1",
+    "typescript": "^5.3.3"
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "posts": [
+    {
+      "id": 1,
+      "userId": 1,
+      "title": "Sample Post Title",
+      "body": "Sample post body content"
+    },
+    {
+      "id": 2,
+      "userId": 1,
+      "title": "Another Post",
+      "body": "More content here"
+    }
+  ],
+  "comments": [
+    {
+      "postId": 1,
+      "id": 1,
+      "name": "Sample Comment",
+      "email": "test@example.com",
+      "body": "This is a test comment"
+    }
+  ],
+  "newPost": {
+    "userId": 1,
+    "title": "Test Post from Automation",
+    "body": "This is a test post created by automation"
+  },
+  "updatePost": {
+    "id": 1,
+    "userId": 1,
+    "title": "Updated Post Title",
+    "body": "Updated post body"
+  }
+}
